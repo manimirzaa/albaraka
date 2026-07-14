@@ -1,0 +1,97 @@
+[
+  {
+    "id": "albaraka-heights",
+    "title": "Al Baraka Heights",
+    "category": "Residential",
+    "location": "Sector F-11, Islamabad",
+    "status": "Completed",
+    "year": "2024",
+    "area": "120,000 sq. ft.",
+    "floors": "14 Floors",
+    "value": "$12.5M",
+    "description": "A luxury residential skyscraper offering premium penthouses and apartments. Constructed with state-of-the-art earthquake-resistant engineering and high-efficiency double-glazed glass facades. The tower stands as a landmark of modern luxury living in Islamabad.",
+    "image": "/src/assets/baraka_heights.png",
+    "features": [
+      "Earthquake Resistant Structure (Zone 4)",
+      "High-speed Smart Elevators",
+      "Rooftop Infinity Pool & Gym",
+      "3-level Dedicated Underground Parking"
+    ]
+  },
+  {
+    "id": "grand-square-mall",
+    "title": "Grand Square Commercial Hub",
+    "category": "Commercial",
+    "location": "Gulberg III, Lahore",
+    "status": "Completed",
+    "year": "2023",
+    "area": "250,000 sq. ft.",
+    "floors": "8 Floors + 2 Basements",
+    "value": "$24.0M",
+    "description": "A high-concept commercial shopping mall and executive office hub. Features a grand atrium, central HVAC system, and custom glass structural curtain walls that optimize natural ambient lighting while keeping heat gain to a minimum.",
+    "image": "/src/assets/commercial_plaza.png",
+    "features": [
+      "Centrally Air-Conditioned (VRF System)",
+      "Smart Fire Suppression System",
+      "Escalator & Capsule Lift Systems",
+      "Integrated Building Management System (BMS)"
+    ]
+  },
+  {
+    "id": "chenab-flyover",
+    "title": "Chenab Expressway Flyover",
+    "category": "Infrastructure",
+    "location": "Chenab Bypass",
+    "status": "Completed",
+    "year": "2022",
+    "area": "1.8 km Span",
+    "floors": "Prestressed Concrete Girder",
+    "value": "$18.2M",
+    "description": "A critical transportation infrastructure project consisting of a 4-lane flyover designed to ease traffic congestion. Constructed using high-strength prestressed concrete girders and advanced pile foundations capable of withstanding extreme hydraulic and seismic stresses.",
+    "image": "/src/assets/infrastructure_bridge.png",
+    "features": [
+      "Prestressed Concrete Girders",
+      "Seismic Isolation Bearings",
+      "LED High-Mast Expressway Lighting",
+      "Reinforced Earth Retaining Walls"
+    ]
+  },
+  {
+    "id": "industrial-logistic-park",
+    "title": "Eco-Industrial Logistic Park",
+    "category": "Industrial",
+    "location": "Port Qasim, Karachi",
+    "status": "Ongoing",
+    "year": "2026",
+    "area": "450,000 sq. ft.",
+    "floors": "Steel Portal Frame (1-2 Floors)",
+    "value": "$15.0M",
+    "description": "A massive warehouse and industrial logistics hub built with prefabricated steel portal frames. Features high-load floor slabs, smart loading bays, solar roof integration, and advanced rainwater harvesting systems to support green industrial practices.",
+    "image": "/src/assets/industrial_warehouse.png",
+    "features": [
+      "Pre-Engineered Steel Building (PEB)",
+      "FM2 Heavy-Duty Jointless Concrete Floor",
+      "12 Automated Dock Levelers",
+      "1MW Solar Panel Array Integration"
+    ]
+  },
+  {
+    "id": "capital-villas",
+    "title": "Capital Premium Villas",
+    "category": "Residential",
+    "location": "DHA Phase VIII, Karachi",
+    "status": "Ongoing",
+    "year": "2026",
+    "area": "45,000 sq. ft. (Total)",
+    "floors": "2 Floors each (10 Villas)",
+    "value": "$8.8M",
+    "description": "An exclusive gated cluster of 10 modern smart villas. Each villa integrates automation systems, private infinity pools, high-end stone masonry facade accents, and thermal insulation layers for ultimate comfort and energy conservation.",
+    "image": "/src/assets/capital_villas.png",
+    "features": [
+      "Smart Home Automation (IoT Enabled)",
+      "Private Swimming Pool & Landscaped Courtyard",
+      "Double Glazed Low-E Windows",
+      "Solar Water Heating System"
+    ]
+  }
+]

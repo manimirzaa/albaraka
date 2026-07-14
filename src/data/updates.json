@@ -1,0 +1,38 @@
+[
+  {
+    "id": "iso-certification-2026",
+    "title": "Al Baraka Builders and Associates Achieves ISO 9051:2025 Certification",
+    "date": "June 15, 2026",
+    "category": "Milestone",
+    "content": "We are proud to announce that Al Baraka Builders and Associates has officially been certified under ISO 9051:2025 for Quality Management Systems in Civil Construction. This certification represents our team's relentless dedication to structural safety, engineering precision, and operational transparency across all of our high-rise and infrastructure projects.",
+    "image": "/src/assets/iso_certification.png",
+    "tags": ["Quality Assurance", "ISO Certified", "Management"]
+  },
+  {
+    "id": "logistic-park-concreting",
+    "title": "Continuous 24-Hour Concrete Pour Completed at Eco-Industrial Park",
+    "date": "May 28, 2026",
+    "category": "On-site progress",
+    "content": "Our engineering crew successfully executed a continuous 24-hour pour of 4,500 cubic meters of high-strength self-compacting concrete (C40/50 mix) for the main logistics slab at Port Qasim. Over 85 transit mixers and 4 concrete pumps operated continuously to ensure a jointless, flat floor finish that meets global industrial standards.",
+    "image": "/src/assets/logistic_park_slab.png",
+    "tags": ["Port Qasim", "Concreting", "Infrastructure"]
+  },
+  {
+    "id": "safety-award-2026",
+    "title": "Celebration of 1.5 Million Safe Man-Hours at Al Baraka Heights",
+    "date": "April 10, 2026",
+    "category": "Safety Achievement",
+    "content": "Safety is our core foundation. We have officially surpassed 1.5 million consecutive man-hours without any lost-time incidents (LTI) at our Al Baraka Heights high-rise residential construction site. Congratulations to our safety officers, structural engineers, and site workers for maintaining a zero-accident workplace.",
+    "image": "/src/assets/safety_award.png",
+    "tags": ["Safety First", "Zero Incidents", "High-Rise"]
+  },
+  {
+    "id": "greenfield-contract-signed",
+    "title": "Al Baraka Builders and Associates Signs Contract for Greenfield Tech-Campus",
+    "date": "March 22, 2026",
+    "category": "New Contract",
+    "content": "We have officially signed a design-build contract for the upcoming Greenfield Tech-Campus in Islamabad. The project spans 15 acres and will incorporate state-of-the-art sustainable engineering, featuring LEED Platinum certification standards, passive thermal cooling layouts, and fully solar-grid integrated structural roofs.",
+    "image": "/src/assets/tech_campus_signing.png",
+    "tags": ["New Project", "Sustainable Construction", "Islamabad"]
+  }
+]
